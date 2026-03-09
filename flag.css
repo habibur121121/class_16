@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mainbox{
+    width: 600px;
+    height: 400px;
+    margin: 80px auto;
+    background-color: green;
+    position: relative;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    background-color: red;
+    border-radius: 50%;
+    top: 0;
+    left: 100px;
+    transform: translate(50%, 50%);
+}
