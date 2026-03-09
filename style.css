@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-section{
+    width: 100%;
+    height: 100vh;
+    /* background-image: url(bdflag.png); */
+    background: linear-gradient(rgba(194, 178, 178, 0.5),rgba(206, 193, 193, 0.5)) , url(photo2.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
